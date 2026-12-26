@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The A4 Story</title>
+<meta name="description" content="One ratio runs the world&#x27;s paperwork. Fold, scale and weigh a sheet to see why A4 is the shape it is.">
+<meta property="og:title" content="The A4 Story">
+<meta property="og:description" content="One ratio runs the world&#x27;s paperwork. Fold, scale and weigh a sheet to see why A4 is the shape it is.">
+<meta property="og:image" content="https://vadym-rogynskyi.github.io/a4-story/cover.jpg">
+<meta property="og:url" content="https://vadym-rogynskyi.github.io/a4-story/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FF4F30">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section class="g"><div><h1>A4</h1><p style="font-size:24px">Most of the planet writes on this rectangle. It is 210 by 297 millimeters, which looks like a mistake. It is the opposite of a mistake.</p></div><div id="s0"></div></section><section class="w g"><div><h2>Fold it in half</h2><p>Go on. The half is a smaller sheet with exactly the same shape. Fold that and it happens again. Only one ratio in the world does this: the long side is the short side times the square root of two, about 1.414.</p><div class="b"><button id="fo">Fold</button><button id="un">Unfold all</button></div><p id="ft" aria-live="polite" style="font-weight:700"></p></div><div id="s1"></div></section><section class="r"><h2>Now try any other shape</h2><p>Drag to change the starting sheet. Each half is drawn at the same width, so you can see whether the shape survives.</p><input type="range" id="ra" min="100" max="200" value="129" aria-label="Ratio"><p id="rt" aria-live="polite" style="font-weight:700"></p><div id="s2"></div></section><section><h2>Someone noticed in 1786</h2><p>The German scientist Georg Christoph Lichtenberg described the trick in a letter that year. Then not much happened for a long time.</p><p>In 1922 an engineer named Walter Porstmann turned it into a German standard, DIN 476. He added one more good idea: start with a sheet that has an area of exactly one square meter, call it A0, and keep cutting. In 1975 it became the international standard ISO 216.</p><div id="s3"></div></section><section class="w g"><div><h2>The postage trick</h2><p>A0 is one square meter. A4 is four cuts later, so sixteen A4 sheets make one square meter. Paper is sold by weight per square meter, so office paper marked 80 weighs 80 ÷ 16, or 5 grams a sheet. No scale needed.</p><input type="range" id="sh" min="1" max="40" value="6" aria-label="Sheets"><input type="range" id="gm" min="60" max="300" step="10" value="80" aria-label="Paper weight"></div><div class="big" id="wt" aria-live="polite"></div></section><section class="n"><h2>How many times can you fold it?</h2><p>People say seven. In 2002 a high school student in California, Britney Gallivan, folded a very long roll of toilet paper twelve times and worked out the math for why it is so hard. Each fold doubles the thickness. Doubling is the kind of thing that seems fine and then is not.</p><input type="range" id="fd" min="0" max="50" value="7" aria-label="Folds"><div class="big" id="fk" aria-live="polite"></div><p id="fc" style="font-size:24px"></p></section><section class="r"><h2>And the rest of the world?</h2><p>The United States, Canada and some neighbors use Letter, 216 by 279 millimeters. Its ratio is about 1.29. Fold it and you get something squarer, fold again and you are back. Two shapes taking turns, neither one quite happy. That is what you saw when the slider was at its starting point.</p></section>
+<script src="kit.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
